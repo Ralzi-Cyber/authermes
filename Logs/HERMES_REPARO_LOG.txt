@@ -1,0 +1,11 @@
+Iniciando reparacao em 10/12/2026 16:19:23,06 
+Maquina: BKO-AUTOMATE 
+ 
+Hermes encontrado no PATH. 
+Hermes responde. 
+Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307
+Install directory: C:\Users\BKO AUTOMATE\AppData\Local\hermes\hermes-agent
+Install method: git
+Python: 3.14.9
+OpenAI SDK: 2.54.0
+Up to date

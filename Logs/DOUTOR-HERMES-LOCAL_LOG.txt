@@ -1,0 +1,6 @@
+Iniciando diagnostico em 10/12/2026 16:19:43,90 
+Maquina: BKO-AUTOMATE 
+ 
+Log encontrado. 
+model.provider=custom 
+model.base_url=localhost:11434/v1 
